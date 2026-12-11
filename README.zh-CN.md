@@ -12,6 +12,10 @@
 
 [English](./README.md) · **简体中文**
 
+<br/>
+
+![流光视界 · Magenta Fluid Studio 预览](./docs/preview.png)
+
 </div>
 
 ---

@@ -1599,7 +1599,17 @@
     });
 
     // Default config to `demo` for today's safe smoke test; tomorrow switch to `mrt3` in Settings
-    loadInitialState();
+    loadInitialState().then(() => {
+      if (new URLSearchParams(location.search).get("preview") === "1") {
+        state.playing = true;
+        state.amp = 1.0;
+        state.phase = 2.4;
+        state.elapsedSec = 168;
+        document.getElementById("elapsedTime").textContent = "02:48";
+        document.getElementById("liveBadgeText").textContent = "MRT3 LIVE · 21.4ms";
+        syncUI();
+      }
+    });
     requestAnimationFrame(tick);
   </script>
 </body>

@@ -12,6 +12,10 @@ Powered by **Google Magenta RealTime 3 (`mrt3_base`)** on NVIDIA GPU + **OpenBMB
 
 **English** · [简体中文](./README.zh-CN.md)
 
+<br/>
+
+![Magenta Fluid Studio Preview](./docs/preview.png)
+
 </div>
 
 ---
