@@ -1,0 +1,8 @@
+{
+  "engine_mode": "mrt3",
+  "dj_mode": "local_minicpm",
+  "llm_enabled": false,
+  "llm_base_url": "https://api.deepseek.com/v1",
+  "llm_model": "deepseek-chat",
+  "llm_api_key": ""
+}

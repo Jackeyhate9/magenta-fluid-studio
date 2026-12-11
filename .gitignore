@@ -1,0 +1,20 @@
+# Model weights (users download separately into these directories)
+models/
+magenta-rt-v3/
+magenta-realtime/
+
+# Local virtual environments & caches
+.venv/
+.venv-win/
+.cache/
+__pycache__/
+*.py[cod]
+outputs/
+
+# User local config (may contain personal API keys)
+studio_config.json
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+*.log
